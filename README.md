@@ -1,1 +1,7 @@
-"# lab-02-4C24-[MATQ]" 
+"# lab-02-4C24-2024-[MATQ]" 
+ 
+"Descripci¢n breve del proyecto" 
+ 
+"## Getting Started" 
+ 
+"Instrucciones para empezar el proyecto" 
